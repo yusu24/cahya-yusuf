@@ -1,0 +1,6 @@
+{
+  "name": "Cahya & Yusuf Wedding",
+  "description": "Undangan pernikahan digital Nor Nabilla Muhammad (Cahya) & M Yusuf Effendi — Minggu, 03 Januari 2027 di PRIMA Hall, Lamongan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
